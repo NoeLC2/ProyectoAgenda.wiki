@@ -59,7 +59,11 @@ El fichero de peticiones "peticions.txt" contiene información como
 | 
 |}
 
-
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 
 
