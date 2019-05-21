@@ -1,6 +1,7 @@
 # Proyecto agenda de Ocupación de espacios para eventos 
 
-## Grupo <br>
+## Grupo 
+#
 
 
 ###      Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
