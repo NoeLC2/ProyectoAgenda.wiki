@@ -1,8 +1,8 @@
-***
-> Proyecto agenda de Ocupación de espacios para eventos 
-***
+txt
+ Proyecto agenda de Ocupación de espacios para eventos 
+
 ## Grupo 
-***
+
 ###      Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
 ###      Jorge
 ###      Ricardo
