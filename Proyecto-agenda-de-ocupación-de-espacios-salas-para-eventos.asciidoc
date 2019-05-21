@@ -21,6 +21,7 @@ Tancat &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Sala 1 &nbsp;&nbs
 
 El fichero de configuración "config.txt"
 2008 11 &nbsp;&nbsp;&nbsp;&nbsp;  año y mes a procesar
+
  &nbsp; ENG  &nbsp;&nbsp;&nbsp;&nbsp; idioma de entrada y salida 
 
 
