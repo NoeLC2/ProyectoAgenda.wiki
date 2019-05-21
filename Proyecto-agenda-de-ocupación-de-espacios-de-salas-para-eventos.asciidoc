@@ -65,7 +65,15 @@ El fichero de peticiones "peticions.txt" contiene información como
 |   |   |   |   |   |
 |   |   |   |   |   |
 
-
+\begin{table}[]
+\begin{tabular}{|l|l|l|l|l|}
+\hline
+ &  &  &  &  \\ \hline
+ &  &  &  &  \\ \hline
+ &  &  &  &  \\ \hline
+ &  &  &  &  \\ \hline
+\end{tabular}
+\end{table}
 
 
 
