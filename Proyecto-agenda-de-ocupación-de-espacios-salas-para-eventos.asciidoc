@@ -1,7 +1,7 @@
 
-**Proyecto agenda de Ocupación de espacios para eventos **
+#**Proyecto agenda de ocupación de espacios para eventos **
 
-**Grupo** 
+##**Grupo** 
 
 Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
 
@@ -9,19 +9,19 @@ Jorge
 
 Ricardo
 
-Proyecto
+##Proyecto
 Generación de una agenda a partir de un fichero de peticiones.
 
 El fichero de peticiones "peticions.txt" contiene información como 
 
 Actividad&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Sala&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Fecha Inicio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Fecha final&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Dias &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Horario
 
-Tancat&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sala 1 &nbsp;&nbsp;&nbsp;01/01/2008 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31/12/2008 &nbsp;&nbsp;&nbsp;LMCJVSG &nbsp;&nbsp;&nbsp;00-07_21-24
+Tancat &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sala 1 &nbsp;&nbsp;&nbsp;01/01/2008 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31/12/2008 &nbsp;&nbsp;&nbsp;LMCJVSG &nbsp;&nbsp;&nbsp;00-07_21-24&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sala 1 &nbsp;&nbsp;&nbsp;01/01/2008 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31/12/2008 &nbsp;&nbsp;&nbsp;LMCJVSG &nbsp;&nbsp;&nbsp;00-07_21-24
 
 
-### El fichero de configuración "config.txt"
-### 2008 11         año y mes a procesar
-### ESP ENG         idioma de entrada y salida 
+El fichero de configuración "config.txt"
+2008 11 &nbsp;&nbsp;&nbsp;&nbsp;  año y mes a procesar
+ESP ENG  &nbsp;&nbsp;&nbsp;&nbsp; idioma de entrada y salida 
 
 
 
