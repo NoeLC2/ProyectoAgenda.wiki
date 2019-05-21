@@ -21,9 +21,9 @@ El fichero de peticiones "peticions.txt" contiene información como
 
 El fichero de configuración "config.txt"
 
-2008 &nbsp; 11 &nbsp;&nbsp;&nbsp;&nbsp;  Año y mes a procesar
+> 2008 &nbsp; 11 &nbsp;&nbsp;&nbsp;&nbsp;  Año y mes a procesar
 
-CAT &nbsp; ENG  &nbsp;&nbsp;&nbsp;&nbsp; Idioma de entrada y salida 
+> CAT &nbsp; ENG  &nbsp;&nbsp;&nbsp;&nbsp; Idioma de entrada y salida 
 
 
 
