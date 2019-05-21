@@ -33,34 +33,8 @@ El fichero de peticiones "peticions.txt" contiene información como
 
 ## Tickets
 
-{| class="wikitable"
-! 
-! 
-! 
-! 
-! 
-|-
-| 
-| 
-| 
-| 
-| 
-|-
-| 
-| 
-| 
-| 
-| 
-|-
-| 
-| 
-| 
-| 
-| 
-|}
-
-|   |   |   |   |   |
-|---|---|---|---|---|
+| Ticket 1  | Ticket 2  |Ticket 3   | Ticket 4 |Ticket 5   |
+|-----------|-----------|-----------|----------|-----------|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
