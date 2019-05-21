@@ -1,5 +1,5 @@
 ***
-# Proyecto agenda de Ocupación de espacios para eventos 
+> Proyecto agenda de Ocupación de espacios para eventos 
 ***
 ## Grupo 
 ***
