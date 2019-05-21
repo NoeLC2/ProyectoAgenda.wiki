@@ -3,9 +3,9 @@
 
 **Grupo** 
 
-      Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
-      Jorge
-      Ricardo
+Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
+Jorge
+Ricardo
 
 Proyecto
 Generación de una agenda a partir de un fichero de peticiones.
