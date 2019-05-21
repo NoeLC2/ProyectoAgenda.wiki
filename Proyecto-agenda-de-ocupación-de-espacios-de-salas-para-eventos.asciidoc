@@ -25,6 +25,8 @@ El fichero de configuración "config.txt"
 
 > CAT &nbsp; ENG  &nbsp;&nbsp;&nbsp;&nbsp; Idioma de entrada y salida 
 
+
+
 ## Hoja de ruta
 
 Generación de una agenda a partir de un fichero de peticiones.
