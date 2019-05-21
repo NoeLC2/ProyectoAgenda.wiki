@@ -33,11 +33,13 @@ El fichero de peticiones "peticions.txt" contiene información como
 
 ## Tickets
 
-| Ticket 1  | Ticket 2  |Ticket 3   | Ticket 4 |Ticket 5   |
+| Ticket    | Ticket 1  |Ticket 2   | Ticket 3 |Ticket 4   |
 |-----------|-----------|-----------|----------|-----------|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Tema |  A | B  | C  | D  |
+|-----------|-----------|-----------|----------|-----------|
+| Estado  | Por Hacer  |  En Progreso | por verificar  | Hecho  |
+|-----------|-----------|-----------|----------|-----------|
+|  Asignado a |   |   |   |   |
 
 \begin{table}[]
 \begin{tabular}{|l|l|l|l|l|}
