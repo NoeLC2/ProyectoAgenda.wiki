@@ -51,7 +51,7 @@ El fichero de peticiones "peticions.txt" contiene información como
 
 
 
-## Problemas de código
+## Problemas Encontrados de código
 
 ## Problemas de equipo
 Distribución de responsabilidades
