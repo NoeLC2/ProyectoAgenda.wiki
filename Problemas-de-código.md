@@ -1,2 +1,4 @@
-## Lorem Ipsum
- es simplemente un texto de relleno de la industria de impresión y tipografía. Lorem Ipsum ha sido el texto ficticio estándar de la industria desde la década de 1500, cuando una impresora desconocida tomó una galera de tipos y la mezcló para hacer un libro de muestras tipo. Ha sobrevivido no solo cinco siglos, sino también el salto a la tipografía electrónica, permaneciendo esencialmente sin cambios. Se popularizó en la década de 1960 con el lanzamiento de las hojas de Letraset que contenían pasajes de Lorem Ipsum, y más recientemente con un software de edición de escritorio como Aldus PageMaker, que incluye versiones de Lorem Ipsum.
+## Problemas encontrados
+
+No ha habido ningún momento en el que no se haya podido avanzar, sin embargo, mirando atrás podemos ver que hay muchas cosas que se podrían haber hecho mejor. 
+La clase de creación del array de días y la que genera el HTML podrían haber sido creadas de una manera completamente diferente, más eficaz y limpia.
