@@ -1,16 +1,4 @@
-# Proyecto agenda de ocupación de espacios para eventos 
-
-## Grupo
-
-Noe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Chief
-
-Jorge
-
-Ricardo
-
-## Proyecto
-
-Generación de una agenda a partir de un fichero de peticiones.
+##Generación de una agenda a partir de un fichero de peticiones.
 El fichero de peticiones "peticions.txt" contiene información como 
 
 > Actividad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Sala &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Fecha Inicio &nbsp;&nbsp;&nbsp;&nbsp;  Fecha Final &nbsp;&nbsp;&nbsp;&nbsp;  Dias &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Horario
