@@ -1,4 +1,4 @@
-## Generación de una agenda a partir de un fichero de peticiones.
+## Lectura de los ficheros
 El fichero de peticiones "peticions.txt" contiene información como 
 
 > Actividad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Sala &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Fecha Inicio &nbsp;&nbsp;&nbsp;&nbsp;  Fecha Final &nbsp;&nbsp;&nbsp;&nbsp;  Dias &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Horario
