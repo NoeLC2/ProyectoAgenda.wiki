@@ -36,6 +36,7 @@ El fichero de peticiones "peticions.txt" contiene información como
 ## Tickets
 
  | Ticket     | Ticket 1 |Ticket 2 | Ticket 3 |Ticket 4 |
+ | ---------- | -------- |-------- | -------- |-------- |
  | Tema       |  A       | B       | C        | D       |
  | Tipo       |  input   | Process | Output   | nn      |
  | Estado     | Por Hacer| Progreso|Verificar | Hecho   |
