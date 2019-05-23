@@ -1,4 +1,6 @@
- | Ticket     | Ticket 1 |Ticket 2 | Ticket 3 |Ticket 4 |
+Se refería a issues cuando hablaba de tickets?? Busqué qué eran los tickets de Github pero no encontré información relevante...
+ 
+| Ticket     | Ticket 1 |Ticket 2 | Ticket 3 |Ticket 4 |
  | ---------- | -------- |-------- | -------- |-------- |
  | Tema       |  A       | B       | C        | D       |
  | Tipo       |  input   | Process | Output   | nn      |
