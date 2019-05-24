@@ -6,9 +6,14 @@ El fichero de peticiones "peticions.txt" contiene información como
 > Tancat &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Sala 1 &nbsp;&nbsp;  01/01/2008 &nbsp;&nbsp;&nbsp;&nbsp;  31/12/2008 &nbsp;&nbsp;&nbsp;  LMCJVSG &nbsp;&nbsp;&nbsp;  00-07_21-24
 
 
-El fichero de configuración "config.txt"
+## Config
 
 > 2008 &nbsp; 11 &nbsp;&nbsp;&nbsp;&nbsp;  Año y mes a procesar
 
 > CAT &nbsp; ENG  &nbsp;&nbsp;&nbsp;&nbsp; Idioma de entrada y salida 
+
+## Internacional
+
+
+## Peticiones
 
