@@ -1,3 +1,5 @@
 # Procesado de peticiones
 
-Una vez tenemos todos los ficheros leídos y con la información almacenada en sus correspondientes objetos, podemos procesar los datos para pasarlos a la salida HTML. La clase ProcessPetitionsMonth co
+Una vez tenemos todos los ficheros leídos y con la información almacenada en sus correspondientes objetos, podemos procesar los datos para pasarlos a la salida HTML. La clase ProcessPetitionsMonth recoge una petición (en retrospectiva, hubiera sido mejor que recogiera una lista de peticiones), un objeto config y un objeto internacional. Primero genera una lista de todas las fechas entre la fecha de inicio y la de finalización con un método que va añadiendo el día siguiente a una fecha mientras este sea anterior a la fecha de finalización. También llama a un método (ConvertWeekDays) que, usando el objecto international, devuelve la lista de días de la semana que corresponde a las abreviaciones especificadas en la petición.
+
+A continuación se hace una comprobación para cada fecha dentro de esa lista. La fecha se eliminará de la lista si el mes y el año no corresponden con lo especificado en el objeto config, o si el día de la semana no corresponde con la lista de días de la semana de la petición.
