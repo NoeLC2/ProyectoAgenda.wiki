@@ -1,4 +1,4 @@
-# Proyecto Agenda Universal
+# Proyecto Agenda
 
 El objetivo de este proyecto es la creación de una agenda de actividades para un cierto mes a partir de un fichero de configuración, uno con todas las peticiones y un fichero con las palabras en el lenguaje que se quiera utilizar.
 
