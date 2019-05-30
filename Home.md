@@ -4,8 +4,8 @@ El objetivo de este proyecto es la creación de una agenda de actividades para u
 
 Participantes:
 * Noé Lozano
-* Jorge [apellido]
-* Ricardo [apellido]
+* Jorge Ponce
+* Ricardo Riera
 
 Páginas de la wiki en las que se explica el funcionamiento del programa:
 
